@@ -1,12 +1,12 @@
 <!-- CURRENT_DOWNLOADS_BEGIN -->
 # ChatGPT 安装版与便携版
 
-最新版本：**26.1120.6357.0**。历史发行版保留。
+最新版本：**26.1123.13983.0**。历史发行版保留。
 
 | 版本 | 使用方式 | 下载 |
 | --- | --- | --- |
-| 安装版 26.1120.6357.0 | 推荐 Windows 10 build 19041 及以上、Windows 11 x64；一个 CMD 自动安装并创建桌面快捷方式 | [安装版下载](https://github.com/3896405/Chatgpt/releases/tag/installer-v26.1120.6357.0) |
-| 纯程序目录便携版 26.1120.6357.0 | 完整解压后直接双击根目录 ChatGPT.exe，无需启动脚本 | [便携版下载](https://github.com/3896405/Chatgpt/releases/tag/portable-flat-v26.1120.6357.0) |
+| 安装版 26.1123.13983.0 | 推荐 Windows 10 build 19041 及以上、Windows 11 x64；一个 CMD 自动安装并创建桌面快捷方式 | [安装版下载](https://github.com/3896405/Chatgpt/releases/tag/installer-v26.1123.13983.0) |
+| 纯程序目录便携版 26.1123.13983.0 | 完整解压后直接双击根目录 ChatGPT.exe，无需启动脚本 | [便携版下载](https://github.com/3896405/Chatgpt/releases/tag/portable-flat-v26.1123.13983.0) |
 
 ## 安装版使用
 
@@ -20,7 +20,7 @@
 
 本版直接提取自官方 MSIX 的 app 目录，未修改程序、未添加第三方补丁、初始化向导、外层启动器或额外技能。不需要运行 CMD、PowerShell、Setup，没有 _internal 套目录。
 
-便携版已通过本机隔离配置的 30 秒窗口及包内后端启动检查；测试机器已有运行时缓存。安装版通过默认安装段一致性、隔离快捷方式与完成窗口测试，未在本机实际执行升级。全新系统、全部插件和任务、旧 Windows 兼容性仍需实测。AI 功能需联网及有效账号，配置可能保存在当前 Windows 用户目录。
+便携版已通过本机隔离配置的 90 秒窗口及包内后端启动复测，首次 30 秒检查未记录后端就绪；测试机器已有运行时缓存。安装版通过默认安装段一致性、隔离快捷方式与完成窗口测试，未在本机实际执行升级。全新系统、全部插件和任务、旧 Windows 兼容性仍需实测。AI 功能需联网及有效账号，配置可能保存在当前 Windows 用户目录。
 
 [全部历史版本](https://github.com/3896405/Chatgpt/releases)
 <!-- CURRENT_DOWNLOADS_END -->
